@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100817">
+  <title>Dünyanın En Güzel Kızının Doğum Günü</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="glow glow-one"></div>
+  <div class="glow glow-two"></div>
+
+  <main>
+    <section id="acilis" class="screen active">
+      <div class="content">
+        <div class="heart">♡</div>
+        <p class="eyebrow">BUGÜN ÇOK ÖZEL BİR GÜN</p>
+        <h1>DÜNYANIN EN GÜZEL KIZININ <span>DOĞUM GÜNÜ</span></h1>
+        <p class="description">Bu küçük yolculuk sadece senin için hazırlandı...</p>
+        <button onclick="ekranDegistir('video')">Başlatmak için tıkla ✦</button>
+        <p class="bottom-note">SENİN İÇİN, TÜM KALBİMLE</p>
+      </div>
+    </section>
+
+    <section id="video" class="screen">
+      <div class="content">
+        <p class="eyebrow">01 — SANA ÖZEL</p>
+        <h2>Önce bu küçük anı izle...</h2>
+        <div class="video-frame">
+          <video id="aysuVideo" controls playsinline preload="metadata">
+            <source src="ScreenRecording_12-10-2026%2021-10-51_1.mp4" type="video/mp4">
+            Tarayıcın bu videoyu oynatamıyor.
+          </video>
+        </div>
+        <p class="description">Hazır olduğunda oynatabilirsin güzelim.</p>
+        <button id="videoDevam" class="hidden" onclick="ekranDegistir('fotograf')">Devam etmek için tıkla ✦</button>
+      </div>
+    </section>
+
+    <section id="fotograf" class="screen">
+      <div class="content">
+        <p class="eyebrow">02 — BİZDEN BİR KARE</p>
+        <h2>Aramızda mesafeler olsa da...</h2>
+        <div class="photo-frame">
+          <img src="bizim-fotograf.PNG" alt="Bizim fotoğrafımız">
+        </div>
+        <p class="description">Bazen tek bir kare bile binlerce şey anlatır.</p>
+        <button onclick="ekranDegistir('mesaj')">Sürprizi görmek için tıkla ✦</button>
+      </div>
+    </section>
+
+    <section id="mesaj" class="screen">
+      <div class="content">
+        <p class="eyebrow">03 — KALBİMDEN SANA</p>
+        <div class="heart">♡</div>
+        <h2>İyi ki doğdun güzelim</h2>
+        <div id="dogumGunuMesaji">
+          Sana yazacağım özel mektup burada yer alacak...
+        </div>
+        <p class="signature">Seni düşünen bir kalpten...</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
