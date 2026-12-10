@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100719">
+  <meta name="description" content="Aysu'ya özel hazırlanmış doğum günü sürprizi ❤️">
+  <title>Aysu'ya Özel ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stars" id="stars"></div>
+
+  <main id="app">
+
+    <!-- 1. AÇILIŞ -->
+    <section class="screen active" id="screen1">
+      <div class="intro-content">
+        <div class="heart-animation">❤️</div>
+        <p class="eyebrow">BUGÜN ÇOK ÖZEL BİR GÜN</p>
+        <h1>DÜNYANIN EN GÜZEL KIZININ DOĞUM GÜNÜ</h1>
+        <p class="subtitle">Bu küçük sürpriz, dünyanın en güzel kızına...</p>
+        <button class="main-button" onclick="startSurprise()">
+          Başlatmak için tıkla
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. VİDEO -->
+    <section class="screen" id="screen2">
+      <div class="content">
+        <p class="eyebrow">SADECE SENİN İÇİN</p>
+        <h2>Bu anı seninle paylaşmak istedim ❤️</h2>
+
+        <div class="video-frame">
+          <video id="birthdayVideo" playsinline controls preload="metadata">
+            <source src="ScreenRecording_12-10-2026 21-10-51_1.mp4" type="video/mp4">
+            Tarayıcınız videoyu oynatamıyor.
+          </video>
+        </div>
+
+        <button id="videoContinue" class="main-button hidden" onclick="showScreen(3)">
+          Devam etmek için tıkla
+        </button>
+      </div>
+    </section>
+
+    <!-- 3. FOTOĞRAF -->
+    <section class="screen" id="screen3">
+      <div class="content">
+        <p class="eyebrow">BİZDEN BİR KARE</p>
+        <h2>Mesafeler uzak olsa da... ❤️</h2>
+
+        <div class="photo-frame">
+          <img src="bizim-fotograf.PNG" alt="Bizim fotoğrafımız">
+        </div>
+
+        <p class="subtitle">Keşke bugün yanında olabilseydim...</p>
+
+        <button class="main-button" onclick="openLetter()">
+          Sürprizi görmek için tıkla
+        </button>
+      </div>
+    </section>
+
+    <!-- 4. MEKTUP -->
+    <section class="screen" id="screen4">
+      <div class="content letter-content">
+        <p class="eyebrow">KALBİMDEN SANA</p>
+        <h2>Senin için küçük bir mektup... 💌</h2>
+
+        <div class="envelope" id="envelope" onclick="revealLetter()">
+          <div class="envelope-back"></div>
+          <div class="letter-paper">
+            <span>İyi ki doğdun Aysu'm ❤️</span>
+            <span class="letter-hint">Mektubunu açmak için dokun</span>
+          </div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-heart">❤️</div>
+        </div>
+
+        <div class="letter-text hidden" id="letterText">
+          <h2>İyi ki doğdun Aysu’m ❤️</h2>
+
+          <p>Bugün 18 yaşına basıyorsun. Hayatının yepyeni bir dönemine adım atarken sana dileyebileceğim en güzel şey, yüzündeki o güzel gülümsemenin hiçbir zaman eksilmemesi.</p>
+
+          <p>Belki şu an aramızda kilometrelerce mesafe var. Sen Azerbaycan’da, ben Türkiye’deyim. Ama inan, mesafeler sana olan sevgimden hiçbir şey eksiltmiyor. Keşke bugün yanında olabilseydim, gözlerinin içine bakarak iyi ki doğdun diyebilseydim.</p>
+
+          <p>Bu arada gözlerinden bahsetmeden geçemem. O güzel gözlerin var ya, bazen tek bir bakışıyla bütün günümü güzelleştirebiliyor. Umarım hayatın boyunca hep mutlulukla parlarlar.</p>
+
+          <p>Ben seninle yalnızca bugünü değil, daha nice doğum günlerini kutlamak istiyorum. 19’unu, 20’ni ve birlikte yaş alacağımız daha kaç güzel yılı… Bir gün bu mesafeleri geride bırakıp doğum günlerini yan yana kutlayacağımıza inanıyorum.</p>
+
+          <p>Hayatıma girdiğin için, bana yaşattığın güzel duygular için teşekkür ederim.</p>
+
+          <p>Seni çok seviyorum Aysu. İyi ki doğdun, iyi ki varsın, iyi ki benimlesin. ❤️</p>
+
+          <div class="final-heart">SENİ ÇOK SEVİYORUM ❤️</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
