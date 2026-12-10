@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10091d">
+<title>Dünyanın En Güzel Kızının Doğum Günü</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="yildizlar"></div>
+
+<main>
+
+<section id="acilis" class="ekran aktif">
+  <div class="icerik">
+    <p class="ust-yazi">BUGÜN HER ŞEY SENİN İÇİN</p>
+    <h1>DÜNYANIN EN GÜZEL KIZININ <span>DOĞUM GÜNÜ</span></h1>
+    <p class="alt-yazi">Senin için hazırladığım küçük bir yolculuk...</p>
+    <button onclick="ekranDegistir('video')">Başlatmak için tıkla ✦</button>
+  </div>
+</section>
+
+<section id="video" class="ekran">
+  <div class="icerik">
+    <p class="ust-yazi">01 · SANA ÖZEL</p>
+    <h2>Önce seni izleyelim</h2>
+
+    <video id="aysuVideo" controls playsinline preload="metadata">
+      <source src="ScreenRecording_12-10-2026%2021-10-51_1.mp4" type="video/mp4">
+      Tarayıcınız video oynatmayı desteklemiyor.
+    </video>
+
+    <button id="videoDevam" class="gizli" onclick="ekranDegistir('fotograf')">
+      Devam etmek için tıkla ✦
+    </button>
+  </div>
+</section>
+
+<section id="fotograf" class="ekran">
+  <div class="icerik">
+    <p class="ust-yazi">02 · BİZDEN BİR KARE</p>
+    <h2>Mesafeler değil, biz...</h2>
+    <img src="assets/bizim-fotograf.jpg" alt="Bizim fotoğrafımız">
+    <button onclick="ekranDegistir('mesaj')">Sürprizi görmek için tıkla ✦</button>
+  </div>
+</section>
+
+<section id="mesaj" class="ekran">
+  <div class="icerik">
+    <p class="ust-yazi">03 · KALBİMDEN SANA</p>
+    <h2>İyi ki doğdun güzelim</h2>
+    <div id="dogumGunuMesaji">
+      Sana yazacağım özel mesaj burada olacak...
+    </div>
+  </div>
+</section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
